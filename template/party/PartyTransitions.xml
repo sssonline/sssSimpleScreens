@@ -46,7 +46,14 @@ along with this software (see the LICENSE.md file). If not, see
         <parameter name="timePeriodTypeId"/>
         <parameter name="periodPurposeEnumId"/>
         <parameter name="pastOnly"/>
+        <parameter name="requireParty"/>
         <actions>
+            <!-- #1381: requireParty='true' offers nothing until partyId is given (a dependent picker whose company is still
+                 blank then says "Pick ... first" instead of listing every company's periods) -->
+            <if condition="requireParty == 'true' &amp;&amp; !partyId">
+                <script>ec.web.sendJsonResponse([options:[], pageSize:20, count:0])</script>
+                <return/>
+            </if>
             <set field="pageIndex" from="pageIndex ?: 0"/>
             <set field="pageSize" from="pageSize ?: 20"/>
             <set field="term" from="term ?: ''"/>
