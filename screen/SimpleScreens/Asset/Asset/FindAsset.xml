@@ -52,7 +52,7 @@ along with this software (see the LICENSE.md file). If not, see
                     <dynamic-options transition="getFacilityList" server-search="true" min-length="0"/></drop-down></default-field></field>
 
                 <field name="receivedDate_from"><default-field title="Received From"><date-time/></default-field></field>
-                <field name="receivedDate_thru"><default-field title="Received Thru"><date-time/></default-field></field>
+                <field name="receivedDate_thru"><default-field title="Received Through"><date-time/></default-field></field>
 
                 <field name="acquireCost"><default-field><text-line size="10" format="#,##0.00##"/></default-field></field>
                 <field name="ownerPartyId"><default-field title="Owner Party">

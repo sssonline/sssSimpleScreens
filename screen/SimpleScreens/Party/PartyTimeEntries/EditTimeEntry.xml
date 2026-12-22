@@ -96,17 +96,17 @@ along with this software (see the LICENSE.md file). If not, see
 
             <field name="instructions1">
                 <conditional-field title="" condition="timeEntry?.fromDate != null &amp;&amp; timeEntry?.thruDate == null">
-                    <display text="To clock out now leave Hours and Thru empty; specify Hours or Thru if your clock out time is in the past"/></conditional-field>
+                    <display text="To clock out now leave Hours and Through empty; specify Hours or Through if your clock out time is in the past"/></conditional-field>
                 <conditional-field title="" condition="!clockInMode">
-                    <display text="Enter values for 2 of the 3 below, or just Hours or From and Thru will be set to now"/></conditional-field>
+                    <display text="Enter values for 2 of the 3 below, or just Hours or From and Through will be set to now"/></conditional-field>
             </field>
             <field name="fromDate">
                 <conditional-field condition="entryEditable"><date-time minute-stepping="1"/></conditional-field>
                 <default-field title="From"><display/></default-field>
             </field>
             <field name="thruDate">
-                <conditional-field title="Thru" condition="entryEditable &amp;&amp; !clockInMode"><date-time minute-stepping="1"/></conditional-field>
-                <conditional-field title="Thru" condition="!clockInMode"><display/></conditional-field>
+                <conditional-field title="Through" condition="entryEditable &amp;&amp; !clockInMode"><date-time minute-stepping="1"/></conditional-field>
+                <conditional-field title="Through" condition="!clockInMode"><display/></conditional-field>
             </field>
             <field name="hours">
                 <conditional-field condition="entryEditable &amp;&amp; !clockInMode" tooltip="Work and paid break time"><text-line size="5"/></conditional-field>

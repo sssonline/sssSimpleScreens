@@ -99,7 +99,7 @@ along with this software (see the LICENSE.md file). If not, see
                 <field name="nextPeriodId" from="timePeriodId"><default-field><hidden/></default-field></field>
                 <field name="timePeriodTypeId"><default-field title="Type">
                     <display text="${description}" text-map="timePeriodType"/></default-field></field>
-                <field name="fromDate"><default-field tooltip="Optional, leave empty to calculate with thru date and period type">
+                <field name="fromDate"><default-field tooltip="Optional, leave empty to calculate with through date and period type">
                     <date-time type="date"/></default-field></field>
                 <field name="thruDate" from="timePeriod.fromDate - 1"><default-field>
                     <display/></default-field></field>

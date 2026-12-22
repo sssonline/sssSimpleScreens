@@ -55,7 +55,7 @@ along with this software (see the LICENSE.md file). If not, see
 
                 <field name="agreementDate"><default-field><date-time/></default-field></field>
                 <field name="fromDate"><default-field title="Valid From"><date-time/></default-field></field>
-                <field name="thruDate"><default-field title="Valid Thru"><date-time/></default-field></field>
+                <field name="thruDate"><default-field title="Valid Through"><date-time/></default-field></field>
 
                 <field name="submitButton"><default-field title="Create"><submit/></default-field></field>
             </form-single>
@@ -79,7 +79,7 @@ along with this software (see the LICENSE.md file). If not, see
                 <display-entity entity-name="mantle.party.PartyDetail" text="PartyNameTemplate"/></default-field></field>
 
             <field name="fromDate"><default-field title="Valid From"><display/></default-field></field>
-            <field name="thruDate"><default-field title="Valid Thru"><display/></default-field></field>
+            <field name="thruDate"><default-field title="Valid Through"><display/></default-field></field>
         </form-list>
     </widgets>
 </screen>
